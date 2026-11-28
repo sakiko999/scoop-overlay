@@ -1,5 +1,5 @@
 {
-    "version": "0.1.5023",
+    "version": "0.1.5057",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5023/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5023/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5057/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5057/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "e5ec496c0f7047fa0642919163b2670465acc672a5e28214a7545bff869bec84",
-                "822b7f2140df4bce08322f173ca088f16378d60635a517a6338407c53c78f328"
+                "2e228311f6c4faf989deedcb29821ca73b1c899fac1fb7d310ba6a8688e9968f",
+                "b060209e22a69d2030caaaab1fe0da381de96bbee312ac7525b972f33935135a"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5023/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5023/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5057/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5057/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "5a813ac172b18d04691e9ccd8c23251f525630eb9456dc6199fe3cac12c60a77",
-                "dd4e75b9bda12ba47270bc80f0d77b03d2e16f93d399eca8fca302865b36598d"
+                "b6b95d438d5a318c0417f2770906538f1a13ec0eb03b0bd0302b70d0e9ce4504",
+                "01b495194a148ebcf3bcf96973ce3df4a7044136325a5f3bd0bb684644df42a5"
             ]
         }
     },

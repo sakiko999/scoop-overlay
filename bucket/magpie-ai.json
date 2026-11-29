@@ -1,5 +1,5 @@
 {
-    "version": "0.1.5082",
+    "version": "0.1.5130",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5082/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5082/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5130/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5130/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "c9d9beb5889d5c4f472015e2ab9edbc942fd62ba42b3bcb8cf8dec8e2b49c1fe",
-                "23ae6be62c7bac70f33f6ac9cea8017a4e9283926fd7f1ee63448254194f8856"
+                "f2a84cbd49235e0779df5a6152dd1d01203c7b27b6ee395b0578d07bc374efb0",
+                "721c2cc9341170ecf6d70b4ab82d6848644b63c10d1d4330e579ce249014470d"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5082/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5082/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5130/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5130/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "e195ec74d72a13dccfc3183c3a9dee4dd99af4f9ed557ca5b49ae21cb74f8374",
-                "e2b51d497cbe96a72a649a821e46eb1680fb6b586387d602bc2cb4054b9f8838"
+                "8ee46b1eb18d7d47f5682fe6acb22eeba493491209338c55bfc3b6c998427b63",
+                "c1c60e7b94dde08facf43da68a4363b295f9d15affc398ab523a415a92907a2a"
             ]
         }
     },

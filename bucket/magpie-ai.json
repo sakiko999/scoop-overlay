@@ -1,5 +1,5 @@
 {
-    "version": "0.1.5479",
+    "version": "0.1.5593",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5479/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5479/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5593/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5593/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "3de65040b59504a8f9a2e54b7bc65390f467e33bafabafcf4ddd8d0746aa7dce",
-                "df745cba51d78c6f9d9c3acd117c7b1b74ef1019643b16712062780916dacabe"
+                "4c1909450ceb36aa22a4a25afc4a13f49d25b224b7fd783dc120fca2632b3a60",
+                "3e7b7aaee87448a1e7c3d2cb0c8d70a869f7a8ba26a47853204f6066f3b54610"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5479/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5479/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5593/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5593/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "2bc4a0fb2dfd3be292f17757ea5eda23fb355391a91f3f9a604d0eb5a38f9eff",
-                "5faeb3c43e75312d3a8d5a9e6b29730dc52ae03069fc79867e2120bbbb090c79"
+                "ac6d53d72bb55effe6192d56be73a0e5f168e94f54bd11083b0b42bdd019091b",
+                "3246c487c7d724454242c3214aad37470b387d4f37392c6c6d5b5c8cd4720b81"
             ]
         }
     },

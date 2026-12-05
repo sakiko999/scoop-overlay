@@ -1,5 +1,5 @@
 {
-    "version": "0.1.5715",
+    "version": "0.1.5773",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5715/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5715/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5773/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5773/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "e910de58a03f54fdb608cdd626a5152181a0c7daf0bec6dde9cb818c72232a64",
-                "1ac61c695722272ccec4fa585cc949f5428ae3a6dfbfaf1b982b85eb708a52c9"
+                "b89a0d19c11232cb65518de8a0dffb80ae2cb9e3806b1c5595311f0aa3bbb893",
+                "6e646e4242bf44834697a2e2470fb4ba59ce725546ecab3ff7711a93b2496e8a"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5715/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5715/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5773/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5773/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "df21c94838f63ad55ac66361ce5edef739db1415de57e5b49c0668807d53191f",
-                "3fcc5d897e8ea869ee1b65fbecf15f9de716f651c6282b334ee7e9a2cc706be4"
+                "8c7decfb8b4b8305025a74e758bda968059f9abdf39acc7611199994fb420c8d",
+                "88b1982fc2cc1a23181d0a449f0d1ac5d9b02cda4e0dca9c3c6d97dcfd1c16d1"
             ]
         }
     },

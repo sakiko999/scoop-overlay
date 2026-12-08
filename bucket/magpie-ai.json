@@ -1,5 +1,5 @@
 {
-    "version": "0.1.5882",
+    "version": "0.1.5916",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5882/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5882/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5916/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5916/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "3666ede90871644ce98215ab03f80050aae0e34b00cd086b667c52ef941f50c6",
-                "48efa120e27a3efadfb406fef90a4c9bb6196dabe531fff1b8f2df162c752658"
+                "f1f31727c493b13e5d490802e84d85dfbea4dfa86156c4c1d13d85ce30c3668e",
+                "55ad286547511a1e73e239abd7abddef5cda290e948617bdfce905ff2aa647bc"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5882/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5882/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5916/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.5916/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "4350696fafab7815314db0cf939141498c95af92554a7dfa9b5512f8d1000d80",
-                "34cf8e71f18e6ce3b150c58a7280a601150b782b65f72c2501fdb368492e99ec"
+                "040e6c5074393c055ce9afd71f9b27259cfe19ffe17355d52caad38aca779b9b",
+                "42f0e67fa669a09dcac11063568faa0f60d56471b504d260da020aefd7c65469"
             ]
         }
     },

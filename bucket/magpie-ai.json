@@ -1,5 +1,5 @@
 {
-    "version": "0.1.6152",
+    "version": "0.1.6227",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6152/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6152/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6227/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6227/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "a120f7318d9711a7f91a3946223f6a8d4cf0933abf4119085f5a4ce9887924ef",
-                "793ad13191345298da29e4f08ec253492ea52f119716bab250376081c7f09aac"
+                "192a8b30aa4d0a6b46dc251740bb1be78640b6e787c0f95ceaf3b7560fb295cf",
+                "325726c23abac3ab99eaeffe0be7ed860c3833aa36a047a5e6624ba25ceb740d"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6152/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6152/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6227/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6227/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "ae166d19a90d4ed0d65155c59cfda6fac6249dd39dcacc06f2d328abc4d6a5f6",
-                "0933664f1ce0df07c2fad32508d9b8d350735416d7848de2c131ec64149a6a72"
+                "5d56da8417b46d9572806170e8d554f19d72a49692d49630e6cc55c7ecbabe8e",
+                "fc5d95fa3cef81c5653fc140a02dc7136b4ad4ecba6ec32995491835d412064c"
             ]
         }
     },

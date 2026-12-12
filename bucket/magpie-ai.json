@@ -1,5 +1,5 @@
 {
-    "version": "0.1.6227",
+    "version": "0.1.6312",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6227/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6227/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6312/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6312/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "192a8b30aa4d0a6b46dc251740bb1be78640b6e787c0f95ceaf3b7560fb295cf",
-                "325726c23abac3ab99eaeffe0be7ed860c3833aa36a047a5e6624ba25ceb740d"
+                "c3d9f063bacdacc6d1d47b4f525d1573a7439132a228e6a843e3bd7aa0e967e1",
+                "ed03d8d7b33bb8902abf5e7cb385026e73fffa46cdda081d05d0fdc8415f5d64"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6227/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6227/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6312/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6312/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "5d56da8417b46d9572806170e8d554f19d72a49692d49630e6cc55c7ecbabe8e",
-                "fc5d95fa3cef81c5653fc140a02dc7136b4ad4ecba6ec32995491835d412064c"
+                "fb1d37cb97ef921bb877edfcb7543f04394bd726e49a6acfacb811abb7c990b6",
+                "f092e83c56bdf333193191b9851cd65f1ddea0940eb90e6192ade11684c6c663"
             ]
         }
     },

@@ -1,5 +1,5 @@
 {
-    "version": "0.7.0",
+    "version": "0.9.1",
     "description": "A modern task manager for Windows, built with Rust and GPUI Kit. (personal fork with manual and automatic system memory cleanup)",
     "homepage": "https://github.com/sakiko999/Argus",
     "license": "AGPL-3.0-or-later",
@@ -11,12 +11,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sakiko999/Argus/releases/download/v0.7.0/Argus_0.7.0_x64.exe#/argus.exe",
-            "hash": "e7627554c767ebd0a901deadbae4ba1c4e37f9150fa75e7725485eaf54fe747e"
+            "url": "https://github.com/sakiko999/Argus/releases/download/v0.9.1/Argus_0.9.1_x64.exe#/argus.exe",
+            "hash": "5537f04f547fb3df9885fd09fce6ceb59c454f9f2415b8d6d6e6833654af734f"
         },
         "arm64": {
-            "url": "https://github.com/sakiko999/Argus/releases/download/v0.7.0/Argus_0.7.0_arm64.exe#/argus.exe",
-            "hash": "193431f5eda9b2f69462d16e4e874669d673fea6d73e1e748d92c2d07a8258eb"
+            "url": "https://github.com/sakiko999/Argus/releases/download/v0.9.1/Argus_0.9.1_arm64.exe#/argus.exe",
+            "hash": "313acd171d1f32d184d276508a1a161217346429f46a991da6a0003bf2fa8f7d"
         }
     },
     "bin": "argus.exe",

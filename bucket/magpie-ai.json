@@ -1,5 +1,5 @@
 {
-    "version": "0.1.6831",
+    "version": "0.1.6878",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6831/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6831/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6878/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6878/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "443d70e9c947c0f3d9c7a03a83a458ac672ca829a20a36f8e62b15fa4ab29f60",
-                "9d592bbdcf27a9fe5e7d046aff164047e49e05d726aa9f82f4f84a031a615b5c"
+                "cbf86010831c69a513e6aa38faad634aaa65feda3556cbf46967bb46e835d747",
+                "702af54b33c184eb48908f1a55198c853a9d6769933ede2364767f17b12cee3e"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6831/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6831/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6878/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6878/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "d8f436a18f2c6110c8290850559846ca988d459393a3dc5d8df20d688c3217ab",
-                "b5a885349176bbe0abaf3b2307c6792903e54a1f7c7c6e079f0dd74f750f3d46"
+                "96aa9def5d38f75a3509749a4d9b5c82e377af052e295b71014d62fde5641523",
+                "4afdb889400013ce67e39c3376afdff04654930b60426d1ccf120abfa7890906"
             ]
         }
     },

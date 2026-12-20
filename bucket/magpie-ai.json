@@ -1,5 +1,5 @@
 {
-    "version": "0.1.6878",
+    "version": "0.1.6923",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6878/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6878/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6923/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6923/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "cbf86010831c69a513e6aa38faad634aaa65feda3556cbf46967bb46e835d747",
-                "702af54b33c184eb48908f1a55198c853a9d6769933ede2364767f17b12cee3e"
+                "5080f6902ed2d561aa5f414174ee192c7868528496f524bba405c8006bbd7046",
+                "64ed7866fca68a4616686d1745bad8b02c6e01ed4ffabdb7e30893b20421380e"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6878/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6878/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6923/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.6923/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "96aa9def5d38f75a3509749a4d9b5c82e377af052e295b71014d62fde5641523",
-                "4afdb889400013ce67e39c3376afdff04654930b60426d1ccf120abfa7890906"
+                "16522a8a4ea4eea2cdeabbf7b8b58096fe517434bd89e8d09e73047cd5968e85",
+                "03c3d74380eaf99cc25af83c34c6a8f89aa1d4adddff21b1a2626a8ea6d4cd0f"
             ]
         }
     },

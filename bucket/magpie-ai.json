@@ -1,5 +1,5 @@
 {
-    "version": "0.1.7078",
+    "version": "0.1.7122",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7078/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7078/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7122/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7122/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "3befd4137be5f6b339942f9b0f5a90ace8bc9a327b0849336c1b495799cb21ab",
-                "fd01fe3ed3f19848d1bf9f1f8e0df9c5907ea5127f4bad6f3e0ad0a466d2e8e0"
+                "521b51a384c739be622d286d88866e7b9b757e2eca378425996f413a45bffa61",
+                "510b1cf02317a5d339da2fff7a0c1c2b25fcf0ca126d00799824eb2d066e7dd4"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7078/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7078/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7122/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7122/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "eebee75e0c3f97a8127a7d857f5e136b117c046ebf09a0c35ea73833ac0540a6",
-                "6364d223c294c7962b8cd90013bc05d9837203e3cfe0a9fc58d67b69149b01ac"
+                "9970fcabc303fa3a1c7ff78dd1ec1cbbc85bf8b6b3cd3425c82a7b055e4dd5d0",
+                "980d2ecfa164a0447f6880ee9dca589fa6838cb92e01aeb629ae51536edbaecd"
             ]
         }
     },

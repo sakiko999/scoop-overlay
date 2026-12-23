@@ -1,5 +1,5 @@
 {
-    "version": "0.1.7122",
+    "version": "0.1.7157",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7122/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7122/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7157/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7157/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "521b51a384c739be622d286d88866e7b9b757e2eca378425996f413a45bffa61",
-                "510b1cf02317a5d339da2fff7a0c1c2b25fcf0ca126d00799824eb2d066e7dd4"
+                "c290cd4a3065037b736693506addfe028b5bcd6bf47146e5253d75d7b4ad86a4",
+                "61163972cdd57b6119e1d6005b2665dab18d2769b3d589823bd34ccdca8adc08"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7122/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7122/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7157/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7157/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "9970fcabc303fa3a1c7ff78dd1ec1cbbc85bf8b6b3cd3425c82a7b055e4dd5d0",
-                "980d2ecfa164a0447f6880ee9dca589fa6838cb92e01aeb629ae51536edbaecd"
+                "31150263165a1a61ef682e738c8fed6990747e5cc3da491d5708a3e2802d2b68",
+                "5a3933b545a7a49ff88c4138dd979e872772d35a18365ca415356f26b268c91b"
             ]
         }
     },

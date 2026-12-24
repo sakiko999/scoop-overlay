@@ -1,5 +1,5 @@
 {
-    "version": "0.1.7298",
+    "version": "0.1.7376",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7298/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7298/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7376/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7376/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "8cfe2c9676783755e164f4953982950e1729204a63ca99e83dc0e279d082b89f",
-                "d133703cb828d1267262bcf61861ec0897e892275ca46689b3201db0b84d27e6"
+                "3ee7832c52404d03d6ce4f061f33a5a492e662b7bfb4b8a4c32713a4af3183f3",
+                "749f4ee580d71766b4a61cd35df99b0ebcab95eb50508ae4554920d18998c28f"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7298/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7298/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7376/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7376/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "75974c26bf3dc9905189d2f5f3deba2b84158cfd79ef3b0baa7f41d150119b21",
-                "e548b0af7686e6dd3e6e2e3a48a50c2e7af53628412721cda975aeb141f686aa"
+                "43dabe17cc26c86748e43d0d6731e4cd6e074576d702c9a0dd251e6a5c40a448",
+                "5279eae5588b6543a67e82d8e41131a781f3fbea9e0095b50c8cf3c163e28d66"
             ]
         }
     },

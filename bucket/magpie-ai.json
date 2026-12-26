@@ -1,5 +1,5 @@
 {
-    "version": "0.1.7760",
+    "version": "0.1.7789",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7760/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7760/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7789/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7789/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "946e1d488a463c8c001bb89c56f9d8c15a5da78ffdf2ab9fdaa78076db7c33e7",
-                "2e601b9d30c12ca95bc56c034989bd3103212275f5afdc2536b0088fb32b2e55"
+                "3b237c95b4e26320dd57d3b6f2a0ae01d44bb8dc182b395157def4cf26225800",
+                "4c080421a9ae242138cea702ef5848158b72ff715412af0f7b420eedd4266a1d"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7760/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7760/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7789/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7789/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "a53087bd7c4f3cc1bed30744148dfafdfd453b9b03162303a3525324aaffed64",
-                "1f4f78412c6ad4740e69eb44d8d9aadc9bb985be037e0b6612d21cd1c95905ff"
+                "8e9771395392aeff35ef81f3708ace68ee9280021d908732dd2d2e9f16e17423",
+                "bbc8af7e48d7fb1c863005902f431b6094850fd4c7aad7f0acd43dfa2e2736ef"
             ]
         }
     },

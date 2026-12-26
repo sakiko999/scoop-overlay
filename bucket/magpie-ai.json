@@ -1,5 +1,5 @@
 {
-    "version": "0.1.7698",
+    "version": "0.1.7733",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7698/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7698/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7733/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7733/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "d04f4ace30616c70adc69d312cfefd7bdabb9f930fc30286fe30fd4e3422cbf7",
-                "4bdbddc7d4a6a13fad94f362d84783a9215312f094d457aa9e2778b86049f1e9"
+                "677711aa1bd70e0940367412bda852a995d74f554c7f10ce8908fb24c074a921",
+                "5604a2c0d5ec283df12583089e1a64603f391725e3c22dbc72230494e4836d7f"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7698/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7698/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7733/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.7733/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "390115efe050dab4149622d58732167dc7883f428616a15f8643ae9a58c8eeaa",
-                "f8d0563359720b160c1d48d9d51d15d1055d9d3a3194c0c1abe0635694ccddfc"
+                "fd151116e16e5240a02fac68a379e93677bec5ffed53781f5845573fb34b48de",
+                "55c859437059fd7b81193e782d262676e8e14ca33c123a91191e54c0d48a3edb"
             ]
         }
     },

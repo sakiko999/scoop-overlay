@@ -1,5 +1,5 @@
 {
-    "version": "0.1.8055",
+    "version": "0.1.8082",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8055/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8055/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8082/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8082/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "61133ec1e3b2bdfe2fb5c3f75b3d3fbdfa9f62c4d083e5d376f19c45a00ead47",
-                "cd6d64f1861e0b4c4b3f21556220e5dd82a2ff795b342436dc4a2fcd8a9bdc02"
+                "4f97373030fb681174e45a39e7ced7dd91626bd103530099fead788c12c4fb27",
+                "2594209b73bb5d77e0ef554814b983d4441daeffeb405915683ade820c395cf3"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8055/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8055/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8082/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8082/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "c35fbff561720bed7ddd0f106aacf2aaa2f1c172d9a6e3b74038799cd9fd5e9e",
-                "21888ac7aab1fb98320aca9249de0a723a56c0adaf97b1fb6b7398b4a716e7fe"
+                "54c47beb70f265a2b51288526701a0337dee2db249a24ecd831f779f93337369",
+                "b61b96f1a47c9a51d8718e330f05a6f21129d56ea31fa38adb1a639a2b89098e"
             ]
         }
     },

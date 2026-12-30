@@ -1,5 +1,5 @@
 {
-    "version": "0.1.8017",
+    "version": "0.1.8055",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8017/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8017/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8055/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8055/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "2175a31ad0175465ae48411647f30353996672b2c369c7e58dfb6416cab4858a",
-                "4f695a185ad1979561babdfcd690bf0fdbd14b38abed526e5324fa54eff0f85a"
+                "61133ec1e3b2bdfe2fb5c3f75b3d3fbdfa9f62c4d083e5d376f19c45a00ead47",
+                "cd6d64f1861e0b4c4b3f21556220e5dd82a2ff795b342436dc4a2fcd8a9bdc02"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8017/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8017/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8055/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8055/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "10b58e74ea36c8b9aaea9fc525bc841c0c5230beb243d646891d57fc733db60b",
-                "7fa0cef9b500f96db54df65faa29b22150f1294af50de449a666299c7001536d"
+                "c35fbff561720bed7ddd0f106aacf2aaa2f1c172d9a6e3b74038799cd9fd5e9e",
+                "21888ac7aab1fb98320aca9249de0a723a56c0adaf97b1fb6b7398b4a716e7fe"
             ]
         }
     },

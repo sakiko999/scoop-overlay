@@ -1,5 +1,5 @@
 {
-    "version": "0.1.8229",
+    "version": "0.1.8260",
     "description": "Unified model, provider, and gateway manager for AI coding agents. (rolling release, tracks GitHub latest)",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -15,22 +15,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8229/magpie-windows-amd64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8229/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8260/magpie-windows-amd64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8260/magpie-cli-windows-amd64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "10370e4bef1020d75925bb14d043e27eddea115a68242a16ce981d1b7a4657fc",
-                "0a7d1c1c9d1bf56f031645c87811a2ce42c67f20f9b2e1d182273db40d2f940b"
+                "5ff164efcd38024d5a5b806fc916fcaf88fd771a5666f3bdf553463c24aa9aee",
+                "675d68a2ad39d39e1c9c5030eeab994fc50fffd419fc610344bf11c9e5ee6c2f"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8229/magpie-windows-arm64.exe#/magpie.exe",
-                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8229/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8260/magpie-windows-arm64.exe#/magpie.exe",
+                "https://github.com/yetone/magpie-releases/releases/download/v0.1.8260/magpie-cli-windows-arm64.exe#/magpie-cli.exe"
             ],
             "hash": [
-                "f74ae8b5bd08820fc5de8ed72efe9479dc49cdb3fbfe6d139b8a430df5d133b9",
-                "62a05169a24702180097c9ee92ce9fefae519e711e15dfd2e6a65e814650cb16"
+                "e3f2135aed200943fcd23db56cfdc56098ef2c07da9f9e79e0e97f6cac28d6b0",
+                "8d715536db97b1199b5f791d89ec5804b6f2fb683690b6f89b02a93a02954f6b"
             ]
         }
     },
